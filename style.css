@@ -51,6 +51,7 @@ a{color:inherit}
 .pic.label{padding:0 0 50px 5%}.pic.label img+img{position:absolute;left:0;bottom:0;width:32%;border-radius:6px}
 .soft h3{font-size:clamp(26px,2.6vw,34px)}.soft .meta{color:var(--lilac);font-weight:600;margin:8px 0 14px}
 .soft ul{margin:18px 0 0;padding:0;list-style:none}.soft li{padding:9px 0;border-top:1px solid #4b4490;line-height:1.45}
+.soft.light{margin-top:clamp(56px,7vw,96px)}.light .meta{color:var(--soft)!important}.light li{border-color:#1b145f26!important}.light .pic img{box-shadow:0 0 0 1px #1b145f1f,0 18px 40px #1b145f33}
 .work{display:grid;gap:clamp(56px,7vw,96px);margin-top:52px}
 .job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,64px)}
 .job h3{font-size:clamp(26px,2.6vw,34px)}
