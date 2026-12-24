@@ -74,6 +74,7 @@ dt{color:var(--lilac);white-space:nowrap;font-variant-numeric:tabular-nums}dd{ma
 .ts p{margin-top:18px;font-size:19px}
 img{height:auto}
 .ts img{width:min(300px,60vw);justify-self:center}
+.ts .face{aspect-ratio:1;object-fit:cover;object-position:50% 0;border-radius:18px}
 .ts .btn{background:var(--ink)}
 
 .contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
