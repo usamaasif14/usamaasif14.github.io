@@ -74,7 +74,7 @@ dt{color:var(--lilac);white-space:nowrap;font-variant-numeric:tabular-nums}dd{ma
 .ts p{margin-top:18px;font-size:19px}
 img{height:auto}
 .ts img{width:min(300px,60vw);justify-self:center}
-.ts .face{aspect-ratio:1;object-fit:cover;object-position:50% 0;border-radius:18px}
+.ts .face{width:min(360px,80vw);border-radius:18px}
 .ts .btn{background:var(--ink)}
 
 .contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -110,7 +110,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
  .flow li,.flow li:first-child{clip-path:none;padding:14px 18px;border-radius:8px}
  .skills,.serve{grid-template-columns:repeat(2,minmax(0,1fr))}
  .steps{grid-template-columns:minmax(0,1fr)}.steps li:nth-child(n){min-height:0}
- .ts img{justify-self:start;width:150px;order:-1}.photo{max-width:320px}
+ .ts img{justify-self:start;width:150px;order:-1}.ts .face{width:min(320px,100%)}.photo{max-width:320px}
 }
 @media(max-width:640px){
  .bar .in,.bar nav{gap:18px}.bar nav a{font-size:16px}.bar .me img{height:28px!important}
