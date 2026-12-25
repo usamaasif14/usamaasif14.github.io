@@ -112,6 +112,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
 .films{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,4vw,56px);margin-top:40px;align-items:start}
 .films figure{margin:0}.films video{display:block;width:100%;height:auto;border-radius:14px;background:var(--ink)}
 .films figcaption{margin-top:18px}.films figcaption p{margin-top:6px;color:var(--soft)}
+.films .tall{grid-column:2;grid-row:1/span 2}
 .steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
 .steps li{background:var(--violet);color:#fff;padding:20px;display:flex;flex-direction:column;border-radius:10px}
 .steps li:nth-child(1){min-height:150px}.steps li:nth-child(2){min-height:200px}.steps li:nth-child(3){min-height:250px}.steps li:nth-child(4){min-height:300px;background:var(--red)}
@@ -124,7 +125,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-betwe
  .flow{grid-template-columns:minmax(0,1fr)}
  .flow li,.flow li:first-child{clip-path:none;padding:14px 18px;border-radius:8px}
  .skills,.serve{grid-template-columns:repeat(2,minmax(0,1fr))}
- .films{grid-template-columns:minmax(0,1fr)}.films .tall{max-width:320px}
+ .films{grid-template-columns:minmax(0,1fr)}.films .tall{max-width:320px;grid-column:auto;grid-row:auto}
  .steps{grid-template-columns:minmax(0,1fr)}.steps li:nth-child(n){min-height:0}
  .ts img{justify-self:start;width:150px;order:-1}.ts .face{width:min(320px,100%)}.photo{max-width:320px}
 }
